@@ -1,8 +1,8 @@
-<img src="https://outmake.app/press/logos/app-icon-1024.png" width="96" alt="Outmake app icon">
+<img src="https://outmake.app/press/social/outmake-avatar-1024.jpg" width="96" alt="Outmake app icon">
 
 # Outmake
 
-**Run local AI models on your Mac.** Outmake is a free, privacy-focused macOS app for running open AI models on Apple silicon Macs. It downloads models from Hugging Face and Civitai with one click, checks each one against the Mac's memory before anything downloads, and runs it on the Mac itself once it is downloaded. There is no Outmake account, no advertising and nothing that identifies you.
+**The AI app for Mac.** Outmake is a free, privacy-focused macOS app for running open AI models on Apple silicon Macs. It downloads models from Hugging Face and Civitai with one click, checks each one against the Mac's memory before anything downloads, and runs it on the Mac itself once it is downloaded. There is no Outmake account, no advertising and nothing that identifies you.
 
 **[Download at outmake.app](https://outmake.app)** · Apple silicon (M1 or later), macOS 26 or later, 8 GB of memory or more
 
